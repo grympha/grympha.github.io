@@ -23,3 +23,17 @@
 
 /* Road to be Legend – album-poster palette, balanced six-game grid. */
 .game.road,.detail-body.road{--tone:#ffcf21;--art:#55232f}.game.road .card-art img{border-radius:15px}.detail-body.road .detail-art img{border-radius:18px}@media(min-width:1051px){.game-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Install help is intentionally separate from the teaser and playable app. */
+.install-guide{margin:10px 0 16px;color:var(--muted);border:1px solid var(--line,#343b4a);border-radius:10px;max-width:100%;overflow-wrap:anywhere}
+.install-guide summary{cursor:pointer;color:var(--tone);padding:10px 12px;min-height:44px;font-size:.9rem;font-weight:750}
+.install-guide summary:focus-visible{outline:2px solid var(--tone);outline-offset:3px}
+.install-guide-body{padding:0 12px 12px}
+.detail-copy .install-guide p{font-size:.86rem;line-height:1.5;margin:0 0 8px;max-width:none}
+.install-guide a{color:var(--tone);font-size:.88rem;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:6px 0}
+.portal-install-note{font-size:.85rem!important;line-height:1.5;max-width:62ch}
+
+.hub-install-link{margin:2px 0 8px;max-width:100%;white-space:normal}
+.hero-copy .hub-install-caption{margin:0 0 12px;font-size:.83rem;line-height:1.45;color:var(--muted)}
+.hub-install-help{max-width:540px;margin:0 0 12px}
+.hub-install-help p{font-size:.86rem!important;line-height:1.5;margin:6px 0 10px!important}
