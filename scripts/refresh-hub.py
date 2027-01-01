@@ -20,7 +20,7 @@ for f in sorted((root/'games').glob('*.html')):
  src=src.replace('</head>','<link rel="manifest" href="../manifest.webmanifest"><link rel="apple-touch-icon" href="../icon-192.png"></head>',1)
  (hub/'games'/f.name).write_text(src)
 # Include a manifest version in the worker cache fingerprint; no user data or other game assets cached.
-paths=['/hub/','/hub/index.html','/hub/manifest.webmanifest','/hub/install.js','/hub/icon-192.png','/hub/icon-512.png','/hub/icon-maskable-512.png','/style.css?v=6','/app.js?v=3','/analytics.js','/assets/brand-v2.svg']
+paths=['/hub/','/hub/index.html','/hub/manifest.webmanifest','/hub/install.js','/hub/icon-192.png','/hub/icon-512.png','/hub/icon-maskable-512.png','/style.css?v=7','/app.js?v=3','/analytics.js','/assets/brand-v2.svg']
 paths+=['/hub/games/'+f.name for f in sorted((hub/'games').glob('*.html'))]
 paths+=['/assets/'+f.name for f in sorted((root/'assets').glob('*.png'))]
 h=hashlib.sha256()

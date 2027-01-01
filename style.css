@@ -37,3 +37,6 @@
 .hero-copy .hub-install-caption{margin:0 0 12px;font-size:.83rem;line-height:1.45;color:var(--muted)}
 .hub-install-help{max-width:540px;margin:0 0 12px}
 .hub-install-help p{font-size:.86rem!important;line-height:1.5;margin:6px 0 10px!important}
+
+.mindquest,.detail-body.mindquest{--tone:#b7a6ff;--art:#25223e}.mindquest .card-art img{border-radius:15px}.mindquest .detail-art img{border-radius:20px}
+@media(max-width:600px){.filters{flex-wrap:wrap}}
